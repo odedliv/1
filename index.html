@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>לינקים למבדק עמית לפי כיתות</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 28px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h1::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .class-link {
+            display: block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            padding: 20px 30px;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .class-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .class-link:active {
+            transform: translateY(-1px);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .class-link {
+                font-size: 18px;
+                padding: 15px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>לינקים למבדק עמית לפי כיתות</h1>
+
+        <div class="links-container">
+            <a href="https://tvuna.edu.gov.il/engine/index.php/lms/register?token=6084f0fbe14272d363b7d33574ef347c67978e6d"
+               class="class-link"
+               target="_blank">
+                כיתה ז'1
+            </a>
+
+            <a href="https://tvuna.edu.gov.il/engine/index.php/lms/register?token=065e874c94b2a127b2e5c692f5bd98e500c26aff"
+               class="class-link"
+               target="_blank">
+                כיתה ז'3
+            </a>
+
+            <a href="https://tvuna.edu.gov.il/engine/index.php/lms/register?token=79cc17fad59e83f892a287ee6eef9543cd7e875c"
+               class="class-link"
+               target="_blank">
+                כיתה ז'4
+            </a>
+
+            <a href="https://tvuna.edu.gov.il/engine/index.php/lms/register?token=1473e77f3f99dbb82bb5aad5cd0e645c0eb34328"
+               class="class-link"
+               target="_blank">
+                כיתה ז'5
+            </a>
+
+            <a href="https://tvuna.edu.gov.il/engine/index.php/lms/register?token=b9f18470347a8220fcb4c104447ab9ac6184f540"
+               class="class-link"
+               target="_blank">
+                כיתה ז'6
+            </a>
+        </div>
+
+        <div class="footer">
+            לחץ על הכיתה הרצויה כדי להיכנס למבדק
+        </div>
+    </div>
+</body>
+</html>
